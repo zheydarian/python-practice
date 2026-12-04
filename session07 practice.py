@@ -1,5 +1,6 @@
 #  حل تمرین 6 با عملگرهای منطقی
 
+
 number = int(int(input("enter number : ")))
 result = False
 
